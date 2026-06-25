@@ -1,0 +1,14 @@
+Privacy-Preserving AI Bounty Judge Submission
+
+Hi! Here is my submission for the Privacy-Preserving AI Bounty Judge assignment.
+
+Repository: [paste your GitHub repository link here]
+
+The repository includes:
+- Solidity contract
+- README
+- Test Plan
+- Architecture Note
+- Reflection Question
+
+Thank you!
